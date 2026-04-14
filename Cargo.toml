@@ -23,7 +23,7 @@ env_logger = "0.8"
 log = "0.4"
 shell-escape = "0.1.4"
 hex = "0.4.0"
-rand = "0.8"
+rand = "0.9"
 smallvec = "1.4.2"
 
 # A noop dependency that changes in the Rust repository, it's a bit of a hack.
